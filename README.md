@@ -1,5 +1,7 @@
 # 瓮城 · 沙箱 wengcheng-sandbox
 
+[中文](README.md) | English
+
 把模型生成的代码关进瓮城：入瓮 → 瓮中验证 → 放行入城。纯 Python 标准库，零依赖。
 
 ## 道统映射
